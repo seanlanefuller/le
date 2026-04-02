@@ -1,0 +1,6 @@
+le
+test_le
+*.o
+.gemini/
+*.tmp
+le_print.txt
